@@ -20,12 +20,12 @@
 
 ## Tarea 3: Módulo de extracción (World Bank API)
 
-- [ ] 3.1 Implementar `fetch_indicator_data()` en `cloud_function/extraction.py` con paginación
-- [ ] 3.2 Implementar lógica de reintentos con backoff exponencial (3 reintentos, timeout 30s)
-- [ ] 3.3 Escribir pruebas unitarias para extracción (`tests/test_extraction.py`)
-  - [ ] 3.3.1 Test de paginación con respuestas mockeadas
-  - [ ] 3.3.2 Test de reintentos y backoff
-  - [ ] 3.3.3 [PBT] Propiedad 3: Completitud de paginación
+- [x] 3.1 Implementar `fetch_indicator_data()` en `cloud_function/extraction.py` con paginación
+- [x] 3.2 Implementar lógica de reintentos con backoff exponencial (3 reintentos, timeout 30s)
+- [x] 3.3 Escribir pruebas unitarias para extracción (`tests/test_extraction.py`)
+  - [x] 3.3.1 Test de paginación con respuestas mockeadas
+  - [x] 3.3.2 Test de reintentos y backoff
+  - [x] 3.3.3 [PBT] Propiedad 3: Completitud de paginación
 
 ## Tarea 4: Módulo de carga (BigQuery)
 
