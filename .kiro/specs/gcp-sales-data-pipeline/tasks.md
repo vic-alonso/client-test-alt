@@ -29,9 +29,9 @@
 
 ## Tarea 4: Módulo de carga (BigQuery)
 
-- [ ] 4.1 Implementar `load_to_bigquery()` en `cloud_function/loading.py`
-- [ ] 4.2 Implementar logging de éxito (count + timestamp) y errores
-- [ ] 4.3 Escribir prueba unitaria con mock de BigQuery client (`tests/test_loading.py`)
+- [x] 4.1 Implementar `load_to_bigquery()` en `cloud_function/loading.py`
+- [x] 4.2 Implementar logging de éxito (count + timestamp) y errores
+- [x] 4.3 Escribir prueba unitaria con mock de BigQuery client (`tests/test_loading.py`)
 
 ## Tarea 5: Entry point de la Cloud Function
 
