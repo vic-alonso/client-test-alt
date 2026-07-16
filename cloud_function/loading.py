@@ -5,7 +5,10 @@ from datetime import datetime, timezone
 
 from google.cloud import bigquery
 
-from cloud_function.transformation import EconomicRecord, record_to_dict
+try:
+    from cloud_function.transformation import EconomicRecord, record_to_dict
+except ImportError:
+    from transformation import EconomicRecord, record_to_dict
 
 logger = logging.getLogger(__name__)
 

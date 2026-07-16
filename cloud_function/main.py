@@ -3,22 +3,32 @@
 import logging
 import os
 
-from cloud_function.extraction import fetch_indicator_data
-from cloud_function.loading import load_to_bigquery
-from cloud_function.transformation import (
-    EconomicRecord,
-    parse_api_response,
-    validate_record,
-    record_to_dict,
-)
+try:
+    from cloud_function.extraction import fetch_indicator_data
+    from cloud_function.loading import load_to_bigquery
+    from cloud_function.transformation import (
+        EconomicRecord,
+        parse_api_response,
+        validate_record,
+        record_to_dict,
+    )
+except ImportError:
+    from extraction import fetch_indicator_data
+    from loading import load_to_bigquery
+    from transformation import (
+        EconomicRecord,
+        parse_api_response,
+        validate_record,
+        record_to_dict,
+    )
 
 logger = logging.getLogger(__name__)
 
 # Configuración por defecto (puede sobreescribirse con variables de entorno)
 DEFAULT_INDICATOR_ID = "NY.GDP.MKTP.CD"
-DEFAULT_PROJECT_ID = os.environ.get("GCP_PROJECT_ID", "")
-DEFAULT_DATASET_ID = os.environ.get("BQ_DATASET_ID", "economic_data")
-DEFAULT_TABLE_ID = os.environ.get("BQ_TABLE_ID", "world_bank_indicators")
+DEFAULT_PROJECT_ID = os.environ.get("GCP_PROJECT", "")
+DEFAULT_DATASET_ID = os.environ.get("BQ_DATASET", "economic_data")
+DEFAULT_TABLE_ID = os.environ.get("BQ_TABLE", "world_bank_indicators")
 
 
 def extract_world_bank_data(request) -> str:
@@ -43,9 +53,9 @@ def extract_world_bank_data(request) -> str:
         Exception: Si la inserción en BigQuery falla.
     """
     indicator_id = os.environ.get("INDICATOR_ID", DEFAULT_INDICATOR_ID)
-    project_id = os.environ.get("GCP_PROJECT_ID", DEFAULT_PROJECT_ID)
-    dataset_id = os.environ.get("BQ_DATASET_ID", DEFAULT_DATASET_ID)
-    table_id = os.environ.get("BQ_TABLE_ID", DEFAULT_TABLE_ID)
+    project_id = os.environ.get("GCP_PROJECT", DEFAULT_PROJECT_ID)
+    dataset_id = os.environ.get("BQ_DATASET", DEFAULT_DATASET_ID)
+    table_id = os.environ.get("BQ_TABLE", DEFAULT_TABLE_ID)
 
     logger.info("Iniciando extracción para indicador: %s", indicator_id)
 

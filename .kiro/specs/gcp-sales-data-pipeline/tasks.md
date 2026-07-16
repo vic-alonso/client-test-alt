@@ -56,6 +56,6 @@
 
 ## Tarea 8: Verificación end-to-end
 
-- [ ] 8.1 Desplegar con `terraform apply` y verificar recursos creados con label `client=test`
-- [ ] 8.2 Ejecutar la Cloud Function manualmente y verificar datos en BigQuery
-- [ ] 8.3 Verificar que Cloud Scheduler está configurado y dispara la función
+- [x] 8.1 Desplegar con `terraform apply` y verificar recursos creados con label `client=test`
+- [x] 8.2 Ejecutar la Cloud Function manualmente y verificar datos en BigQuery
+- [x] 8.3 Verificar que Cloud Scheduler está configurado y dispara la función
