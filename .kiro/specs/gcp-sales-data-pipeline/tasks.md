@@ -51,8 +51,8 @@
 
 ## Tarea 7: CI/CD con Cloud Build
 
-- [ ] 7.1 Crear `cloudbuild.yaml` en la raíz con pasos: test → terraform init → plan → apply
-- [ ] 7.2 Verificar que el pipeline ejecuta pruebas antes del despliegue
+- [x] 7.1 Crear `cloudbuild.yaml` en la raíz con pasos: test → terraform init → plan → apply
+- [x] 7.2 Verificar que el pipeline ejecuta pruebas antes del despliegue
 
 ## Tarea 8: Verificación end-to-end
 
