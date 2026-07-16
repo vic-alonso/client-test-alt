@@ -35,8 +35,8 @@
 
 ## Tarea 5: Entry point de la Cloud Function
 
-- [ ] 5.1 Implementar `extract_world_bank_data()` en `cloud_function/main.py` que orquesta extracción → transformación → carga
-- [ ] 5.2 Probar manualmente la función localmente con una llamada directa a la World Bank API
+- [x] 5.1 Implementar `extract_world_bank_data()` en `cloud_function/main.py` que orquesta extracción → transformación → carga
+- [x] 5.2 Probar manualmente la función localmente con una llamada directa a la World Bank API
 
 ## Tarea 6: Infraestructura Terraform
 
