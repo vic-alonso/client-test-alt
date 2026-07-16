@@ -40,14 +40,14 @@
 
 ## Tarea 6: Infraestructura Terraform
 
-- [ ] 6.1 Crear `terraform/variables.tf` con variables (project, region, environment, label client)
-- [ ] 6.2 Crear `terraform/backend.tf` con backend remoto en GCS
-- [ ] 6.3 Crear `terraform/main.tf` con provider de GCP
-- [ ] 6.4 Crear `terraform/bigquery.tf` con dataset y tabla (esquema: country, country_code, indicator, indicator_name, year, value, decimal, ingestion_timestamp)
-- [ ] 6.5 Crear `terraform/cloud_function.tf` con la Cloud Function (Python, trigger HTTP)
-- [ ] 6.6 Crear `terraform/cloud_scheduler.tf` con job semanal (expresión cron configurable)
-- [ ] 6.7 Crear `terraform/outputs.tf` con URLs y nombres de recursos
-- [ ] 6.8 Verificar `terraform plan` sin errores
+- [x] 6.1 Crear `terraform/variables.tf` con variables (project, region, environment, label client)
+- [x] 6.2 Crear `terraform/backend.tf` con backend remoto en GCS
+- [x] 6.3 Crear `terraform/main.tf` con provider de GCP
+- [x] 6.4 Crear `terraform/bigquery.tf` con dataset y tabla (esquema: country, country_code, indicator, indicator_name, year, value, decimal, ingestion_timestamp)
+- [x] 6.5 Crear `terraform/cloud_function.tf` con la Cloud Function (Python, trigger HTTP)
+- [x] 6.6 Crear `terraform/cloud_scheduler.tf` con job semanal (expresión cron configurable)
+- [x] 6.7 Crear `terraform/outputs.tf` con URLs y nombres de recursos
+- [x] 6.8 Verificar `terraform plan` sin errores
 
 ## Tarea 7: CI/CD con Cloud Build
 
