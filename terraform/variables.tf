@@ -6,7 +6,7 @@ variable "project" {
 variable "region" {
   description = "Región de GCP para el despliegue de recursos"
   type        = string
-  default     = "us-central1"
+  default     = "europe-west1"
 }
 
 variable "environment" {
